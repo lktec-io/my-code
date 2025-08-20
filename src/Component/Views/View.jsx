@@ -5,7 +5,6 @@ import { NavLink } from "react-router-dom";
 
 function View() {
   const [mydata, setMydata] = useState([]);
-
    
   const fetching = async () => {
     const response = await axios.get("http://localhost:8081/api/ticket/data");

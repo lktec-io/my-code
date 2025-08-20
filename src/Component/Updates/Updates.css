@@ -1,0 +1,115 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,500;0,600;0,700;0,900;1,500;1,600&display=swap");
+.up1{
+    font-family: poppins;
+    background: linear-gradient(to left, #a61918, #00f2fe );
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+.header{
+     width: 25%;
+  margin: 5px auto;
+  margin-bottom: 50px;
+  height: 400%;
+  border: 1px solid rgb(252, 226, 226);
+  background-color: rgb(134, 132, 132);
+  border-radius: 10px;
+  box-shadow: 2px 1px 8px rgb(214, 214, 214);
+  font-family: poppins;
+  padding: 20px;
+}
+.header h3{
+    color: #0c1f05;
+    display: flex;
+    justify-content: center;
+}
+.Header .input-in label{
+   margin-right:110px ;
+}
+.input-in input{
+    border-radius: 3px;
+   
+    padding: 5px;
+}
+.btnm {
+  padding: 4px 10px;
+  color: rgb(255, 255, 255);
+  background-color: rgb(53, 53, 248);
+  border-radius: 10px;
+  margin-top: 10px;
+  width: 40%;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 13px;
+}
+.btn1 {
+  padding: 5px 15px;
+  color: aliceblue;
+  background-color: rgb(3, 119, 3);
+  border-radius: 15px;
+  margin-top: 10px;
+  border: none;
+   cursor: pointer;
+   text-decoration: none;
+   font-size: 12px;
+ }  
+.btn3{
+    border: none;
+    border-radius: 10px;
+    padding: 5px 10px ;
+    cursor: pointer;
+    margin: 12px;
+    position: relative;
+    z-index: 0;
+    color:#fff ;
+
+}
+.btn3::after
+{
+content:"" ;
+z-index: -1;
+position: absolute;
+height: 100%;
+width: 100%;
+background-color: #333;
+left: 0;
+top: 0;
+border-radius: 12px;
+
+}
+.btn3::before{
+    content: "";
+    background: linear-gradient(
+        40deg,
+        #FF0000, #FF7300, #FFFB00, #48FF00,
+        #00FFD5, #002BFF, #FF00C8, #FF0000
+    );
+position: absolute;
+top: -2px;
+left: -2px;
+background-size: 600%;
+z-index: -1;
+width: calc(100% +  4px);
+height: calc(100% +  4px);
+filter: blur(8px);
+animation: glowing 20s linear infinite;
+transition: opacity .3s ease-in-out;
+opacity: 1;
+}
+@keyframes glowing {
+    0% {background-position: 0 0;}
+     50% {background-position: 400% 0;}
+      100% {background-position: 0 0;}
+}
+.btn3:hover::before{
+    opacity: 6;
+
+}
+.btn3:active::after{
+    background: transparent;
+}
+.btn3:active{
+    color: #000;
+    font-weight: bold;
+}
